@@ -96,7 +96,7 @@ class ArbolVarones:
             self._recorrer_inorden_rec(nodo.derecho)
 
 
-# Sección principal (se ejecuta al correr en OnlineGDB)
+# Sección principal 
 # ------------------------------
 
 registro = ArbolVarones()
@@ -124,4 +124,5 @@ print("\nEliminando varón con DNI 60...")
 registro.eliminar(60)
 
 # Mostrar árbol actualizado
+
 registro.recorrer_inorden()
